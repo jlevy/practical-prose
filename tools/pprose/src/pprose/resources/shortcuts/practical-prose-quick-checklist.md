@@ -35,7 +35,9 @@ for pre-publish audit of an already-drafted doc.
 
 - [ ] **P1 Suitability:** Is the task named?
   Does the output shape (recommendation, findings, milestones, …) fit the task?
-  Is the reader burden the document removes named (P1.6)?
+  Is the reader burden the document removes named (P1.6)? When readers need to apply a
+  rule, consider
+  testing it with a new case (`pprose guidelines writing-practical-guides`).
 - [ ] **P2 Scope:** Is the scope declared at the opening, and does the body honor it?
   Is what the document is *not competent to conclude* named (P2.5)?
 - [ ] **P3 Breadth:** Within scope, are the relevant case classes, prior work, and
