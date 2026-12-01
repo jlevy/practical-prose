@@ -489,6 +489,25 @@ What reader situations does it serve, what foundations must appear early, what
 controversies and technical depths must not be skipped, and which sources and reviewers
 are necessary for credibility?
 
+## Test a Rule With a New Case
+
+Use this optional check when a guide teaches readers to apply a consequential rule or
+make a decision at a boundary.
+During draft review, choose a case that differs from the worked example.
+Write down the expected answer and the passage that should let the reader reach it.
+
+Give the reader the new case without hints.
+Ask what they would do or conclude and which passage they used.
+Record their answer, the passage they used, and any help they needed.
+If the guide omits a rule or makes it hard to find, revise the relevant passage and try
+a comparable fresh case.
+Label a model simulation as such.
+
+For example, a guide might show that the median of 1, 2, and 100 is 2. Ask the reader to
+find the median of 1, 2, 3, and 100. If the reader cannot find what to do with four
+values, add the rule for averaging the middle two values after sorting.
+Try a new even-sized sample on the next pass.
+
 ## Voice
 
 A guide’s voice should combine three qualities.
